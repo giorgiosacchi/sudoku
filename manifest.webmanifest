@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Sudoku compatto",
+  "short_name": "Sudoku",
+  "lang": "it",
+  "description": "Sudoku 9×9 con interfaccia compatta, tre livelli e gioco offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
