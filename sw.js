@@ -1,6 +1,6 @@
 /* Cache solo per Sudoku, non per gli altri siti dello stesso dominio. */
 const PREFIX='giorgiosacchi-sudoku-pwa-';
-const CACHE=PREFIX+'v2-20261204';
+const CACHE=PREFIX+'v2-20261204b';
 const BASE=new URL('./',self.location.href);
 const INDEX=new URL('index.html',BASE).href;
 const ASSETS=new Set([INDEX,...['manifest.webmanifest','icon-192.png','icon-512.png'].map(x=>new URL(x,BASE).href)]);
